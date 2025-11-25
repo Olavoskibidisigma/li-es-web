@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+header {
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+.input-area {
+  display: flex;
+  padding: 25px;
+  background: #f8f9fa;
+  gap: 15px;
+}
+
+#novoItem {
+  flex: 1;
+  padding: 15px;
+  font-size: 1.1rem;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+#novoItem:focus {
+  border-color: #4facfe;
+  box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.2);
+}
+
+#btnAdicionar {
+  padding: 15px 25px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+#btnAdicionar:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+#listaItens {
+  list-style: none;
+  padding: 0 25px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 18px;
+  margin: 12px 0;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 5px solid #4facfe;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s;
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.item.comprado {
+  background: #f1f3f5;
+  opacity: 0.7;
+  border-left-color: #28a745;
+}
+
+.item.comprado span {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.item span {
+  flex: 1;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.item button {
+  padding: 10px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.btn-editar {
+  background: #ffc107;
+  color: white;
+}
+
+.btn-editar:hover {
+  background: #e0a800;
+}
+
+.btn-excluir {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-excluir:hover {
+  background: #c82333;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #343a40;
+  color: white;
+  font-weight: bold;
+}
